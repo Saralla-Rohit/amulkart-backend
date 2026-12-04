@@ -7,7 +7,9 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class AmulkartApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(AmulkartApplication.class, args);
+		SpringApplication app=new SpringApplication(AmulkartApplication.class);
+		// app.setAdditionalProfiles("dev");
+		app.run(args);
 	}
 
 }
